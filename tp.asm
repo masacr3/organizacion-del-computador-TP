@@ -1,6 +1,6 @@
 ; ============================================================================
 ; Trabajo Practico Final - Organizacion del Computador (75.03 / 95.57)
-; Alumnos: [mamancayo ezequiel victor] y [Nombre]
+; Alumnos: [mamancayo ezequiel victor] y [Leonel Rolon]
 ; Descripcion: Codificador y Decodificador Base64
 ; ============================================================================
 
